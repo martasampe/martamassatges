@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Paleta de marca: teal + daurat + rosa pàl·lid */
+  --color-beix: #F5E8DE;
+  --color-beix-fosc: #EDE0D4;
+  --color-sage: #7BB0AD;
+  --color-sage-fosc: #2D7A72;
+  --color-terracota: #C4A030;
+  --color-brun: #1A4948;
+  --color-brun-clar: #4D8580;
+  --color-background: #F5E8DE;
+  --color-foreground: #1A4948;
+
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-dm-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-beix);
+  color: var(--color-brun);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  line-height: 1.2;
+}
