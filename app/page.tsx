@@ -19,15 +19,12 @@ export default function HomePage() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-brun/75 via-brun/50 to-brun/20" />
         <div className="relative z-10 max-w-6xl mx-auto px-6 text-beix">
-          <p className="text-xs uppercase tracking-[0.3em] mb-6 text-terracota font-sans">
-            Massatges Terapèutics i Holístics · Empordà i Girona
-          </p>
-          <h1 className="font-serif text-5xl md:text-7xl font-light leading-tight mb-4 max-w-2xl">
-            El teu cos sap el que necessita.
+          <h1 className="font-serif text-5xl md:text-7xl font-light leading-tight mb-4 max-w-3xl uppercase tracking-wide">
+            Massatges Terapèutics Holístics
           </h1>
           <div className="w-10 h-px bg-terracota mb-6" />
-          <p className="text-xl md:text-2xl font-serif font-light mb-10 text-beix/85 italic">
-            Torna a la teva essència.
+          <p className="text-sm md:text-base uppercase tracking-[0.35em] text-beix/85 mb-10 font-sans">
+            Girona · Celrà · Empordà
           </p>
           <a
             href={site.whatsappUrl}

@@ -1,6 +1,6 @@
 export const site = {
   name: "Marta Massatges Terapèutics",
-  tagline: "El teu cos sap el que necessita. Torna a la teva essència.",
+  tagline: "Massatgista terapèutica i holística · Girona, Celrà i Empordà",
   description:
     "Massatges terapèutics i holístics a l'Empordà i a Girona. Marta Sampedro, naturòpata i massatgista holística amb més de 15 anys d'experiència.",
   phone: "679960006",

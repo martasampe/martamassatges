@@ -24,13 +24,13 @@ export default function Navbar() {
           <Image
             src={site.logo}
             alt={site.name}
-            width={40}
-            height={40}
-            className="rounded-full object-cover"
+            width={44}
+            height={44}
+            className="rounded-full object-cover ring-2 ring-terracota"
           />
-          <span className="font-serif text-lg font-medium text-brun leading-tight hidden sm:block">
-            Marta<br />
-            <span className="text-sm font-normal text-brun-clar">Massatges Terapèutics</span>
+          <span className="font-serif leading-tight hidden sm:block">
+            <span className="block text-xl font-semibold uppercase tracking-[0.1em] text-sage-fosc">MARTA</span>
+            <span className="block text-base font-light text-brun">Massatges Terapèutics</span>
           </span>
         </Link>
 
